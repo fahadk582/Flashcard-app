@@ -1,6 +1,6 @@
 # Flashcard Learning App
 
-A desktop flashcard revision app built with Python, Tkinter (GUI) and SQLite. It was built as an A-Level Computer Science project.
+A desktop flashcard revision app built with Python, Tkinter (GUI) and SQLite.
 
 ## Features
 - **User accounts:** register, log in, and change your username or password
