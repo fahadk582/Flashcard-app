@@ -1,4 +1,4 @@
-# Flashcard Revision App - A-Level Computer Science
+# Flashcard Revision App
 # Python 3, Tkinter (GUI), SQLite (Database)
 
 import tkinter as tk
